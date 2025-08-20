@@ -1,0 +1,2 @@
+# Blender_MMDCameraScale
+用于缩放MMDtool导入到Blender的镜头时间轴，优化关键帧以适配其他帧率以避免跳帧。
