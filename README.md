@@ -9,7 +9,7 @@ Author: **RedialC**
 ---
 
 ## 📖 插件介绍 / Description
-**MMDScale** 是一个 Blender 插件，可以在时间轴（X 轴）上缩放关键帧。  
+**MMDScale** 是一个 Blender 插件，可以在时间轴（X 轴）上缩放关键帧。主要用于优化VMD相机数据在blender使用高帧率渲染时直接缩放产生的跳帧问题。  
 **MMDScale** is a Blender add-on that scales keyframes on the timeline (X axis).
 
 它会保持 **原本相邻的关键帧对（后一 = 前一 + 1）** 在缩放后依然相邻。  
@@ -21,10 +21,6 @@ It preserves **originally adjacent key pairs (next = prev + 1)** after scaling.
 - Default scale factor = 2.0  
 - 支持对象 / 骨骼动画和形态键动画  
 - Supports Object/Bone animations and Shape Keys animations  
-- 面板位置：Dope Sheet / Graph Editor / 3D View 的 N 面板  
-- UI panels in Dope Sheet / Graph Editor / 3D View N-panel  
-- Dope Sheet / Graph Editor 顶栏也有快捷按钮  
-- Quick access buttons in Dope Sheet / Graph Editor headers  
 
 ---
 
